@@ -2,9 +2,13 @@
 
 MATLAB and Python code accompanying a study of on-beat, off-beat, and subdivision clapping. The pipeline estimates individual clap times from bilateral wrist acceleration recordings and exports condition-specific trial tables.
 
-## Data access and input format
+## Published timing data
 
-Reproduction requires access to the original acceleration recordings. The repository contains the code, settings, and reference fingerprints for the study dataset. Provide the recordings separately as inputs.
+The [public dataset](../bilateral-clap-timing-data.zip) contains the derived clap timestamps. Use the trial CSVs directly to calculate interclap intervals and between-participant timing differences.
+
+## Input format for the extraction pipeline
+
+The extraction pipeline requires the original acceleration recordings as input. The code, settings, and reference fingerprints correspond to the study dataset.
 
 Place the twelve input ZIP archives in a single directory. The dates are `20250708`, `20250709`, `20250715`, `20250731`, `20250806`, and `20250807`. Each date needs a left-hand (`_l.zip`) and a right-hand (`_r.zip`) archive. For example, the first pair is `20250708_l.zip` and `20250708_r.zip`. Keep the recording folders inside each archive. Sensor CSVs contain timestamps in milliseconds in column B and the three acceleration components in columns C–E.
 
@@ -14,7 +18,7 @@ Place the twelve input ZIP archives in a single directory. The dates are `202507
 - MATLAB R2024a with Signal Processing Toolbox
 - Python 3.12.14 with NumPy 2.3.5
 
-## Run the analysis
+## Run the extraction pipeline
 
 From PowerShell in the repository folder, run the following commands. Replace the example paths with the paths on your computer. Choose a new or empty directory for the output. You can omit `--matlab` when `matlab` is on your command search path.
 
