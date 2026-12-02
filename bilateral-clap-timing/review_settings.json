@@ -1,0 +1,173 @@
+{
+  "exclude_trial": "20250731-130452",
+  "exclude_sensors": [
+    "A",
+    "B"
+  ],
+  "exclusion_scope_note": "ユーザー指定：Aのセンサ不調により試行全体（A・B）を除外。",
+  "boundary_exclusions": [
+    {
+      "trial": "20250806-135900",
+      "sensor": "E",
+      "hand": "l",
+      "old_detection_no": 1,
+      "time_ms": 50343058,
+      "task_start_ms": 50348508,
+      "reason": "before_task_motion"
+    },
+    {
+      "trial": "20250806-135900",
+      "sensor": "E",
+      "hand": "r",
+      "old_detection_no": 1,
+      "time_ms": 50337997,
+      "task_start_ms": 50343637,
+      "reason": "before_task_motion"
+    },
+    {
+      "trial": "20250807-141712",
+      "sensor": "E",
+      "hand": "l",
+      "old_detection_no": 182,
+      "time_ms": 51620660,
+      "task_end_ms": 51617930,
+      "reason": "after_task_motion"
+    }
+  ],
+  "artifact_replacements": [
+    {
+      "trial": "20250709-141316",
+      "sensor": "B",
+      "hand": "r",
+      "old_detection_no": 177,
+      "time_ms": 51382270
+    },
+    {
+      "trial": "20250807-142908",
+      "sensor": "E",
+      "hand": "r",
+      "old_detection_no": 8,
+      "time_ms": 52163460
+    }
+  ],
+  "recovery_targets": [
+    {
+      "trial": "20250708-133944",
+      "sensor": "C",
+      "hand": "l",
+      "claps": [
+        38,
+        39
+      ]
+    },
+    {
+      "trial": "20250708-144758",
+      "sensor": "C",
+      "hand": "r",
+      "claps": [
+        113
+      ]
+    },
+    {
+      "trial": "20250709-140338",
+      "sensor": "C",
+      "hand": "r",
+      "claps": [
+        140
+      ]
+    },
+    {
+      "trial": "20250709-143054",
+      "sensor": "C",
+      "hand": "r",
+      "claps": [
+        115
+      ]
+    },
+    {
+      "trial": "20250806-144742",
+      "sensor": "E",
+      "hand": "r",
+      "claps": [
+        149
+      ]
+    },
+    {
+      "trial": "20250807-144802",
+      "sensor": "D",
+      "hand": "r",
+      "claps": [
+        41
+      ]
+    },
+    {
+      "trial": "20250807-152849",
+      "sensor": "E",
+      "hand": "r",
+      "claps": [
+        164
+      ]
+    },
+    {
+      "trial": "20250807-153312",
+      "sensor": "F",
+      "hand": "l",
+      "claps": [
+        26
+      ]
+    },
+    {
+      "trial": "20250709-141316",
+      "sensor": "B",
+      "hand": "r",
+      "claps": [
+        177
+      ]
+    },
+    {
+      "trial": "20250807-142908",
+      "sensor": "E",
+      "hand": "r",
+      "claps": [
+        8
+      ]
+    }
+  ],
+  "search_half_window_ms": 150,
+  "max_recovery_deviation_ms": 20,
+  "minimum_peak_distance_ms": 500,
+  "local_noise_multiplier": 3,
+  "alignment_tolerance_ms": 250,
+  "single_hand_overrides": [
+    {
+      "trial": "20250709-140338",
+      "sensor": "C",
+      "clap_no": 140,
+      "adopted_hand": "left"
+    },
+    {
+      "trial": "20250709-143054",
+      "sensor": "C",
+      "clap_no": 115,
+      "adopted_hand": "left"
+    },
+    {
+      "trial": "20250807-144802",
+      "sensor": "D",
+      "clap_no": 41,
+      "adopted_hand": "left"
+    },
+    {
+      "trial": "20250807-152849",
+      "sensor": "E",
+      "clap_no": 164,
+      "adopted_hand": "left"
+    },
+    {
+      "trial": "20250807-153312",
+      "sensor": "F",
+      "clap_no": 26,
+      "adopted_hand": "right"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+detection/
+review/
+拍手時刻/
+raw/
+data/
+input-zips/
+output*/
+*.csv
+*.zip
+*.log

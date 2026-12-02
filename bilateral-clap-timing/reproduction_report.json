@@ -1,0 +1,29 @@
+{
+  "summary": {
+    "trials": 119,
+    "person_trial_records": 298,
+    "mean_rows": 53938,
+    "mean_missing": 0,
+    "single_hand_observed": 5,
+    "excluded_motion_peaks": 3,
+    "excluded_extreme_artifacts": 2,
+    "excluded_sensor_records": 4
+  },
+  "matched_trial_csv": 119,
+  "matched_final_tables": 2,
+  "status": "passed",
+  "raw_csv_identical_to_working_copy": 600,
+  "peak_time_series_identical": 600,
+  "input": {
+    "original_archives": 11,
+    "repacked_archive": "20250708_r.zip",
+    "repacked_original_csv_files": 50
+  },
+  "date_jst": "2026-12-02",
+  "environment": {
+    "os": "Windows",
+    "matlab": "R2024a",
+    "python": "3.12.14",
+    "numpy": "2.3.5"
+  }
+}
