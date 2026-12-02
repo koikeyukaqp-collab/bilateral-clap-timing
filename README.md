@@ -1,15 +1,15 @@
 # Bilateral Clap Timing
 
-This repository contains MATLAB and Python code for extracting individual clap timestamps from bilateral acceleration recordings in the on-beat, off-beat, and subdivision conditions.
+MATLAB and Python code for estimating individual clap timestamps from bilateral wrist acceleration recordings in the on-beat, off-beat, and subdivision conditions.
 
-## Code and reproduction
+## Published data
 
-See the [analysis README](bilateral-clap-timing/README.md) for software requirements, input formats, and commands. The extraction pipeline takes the original acceleration recordings as input. The public dataset below contains the derived clap timestamps, so users can compute interclap intervals and between-participant timing differences directly from those tables.
+The [trial-level clap timing dataset](bilateral-clap-timing-data.zip) contains 53,938 derived timestamps from 119 trials (40 on-beat, 39 off-beat, and 40 subdivision). It includes one CSV per trial, a trial index, a list of the five single-hand timing decisions, and a data README. Times are in milliseconds relative to a common origin within each trial. Participant labels apply within each trial.
 
-## Data
+The CSVs can be used directly to calculate interclap intervals and between-participant timing differences.
 
-Download the [trial-level clap timing data](bilateral-clap-timing-data.zip). The archive contains 119 trial CSVs (40 on-beat, 39 off-beat, and 40 subdivision), an index, a record of the five single-hand timing decisions, and a data README. Timestamps are in milliseconds and share a common origin within each trial. Participant labels are trial-specific. The raw acceleration recordings are required to rerun peak detection and are not included in the timing archive.
+## Code
 
-## Versions
+The [analysis README](bilateral-clap-timing/README.md) describes the extraction pipeline, its settings, and the verification procedure. Running the extraction pipeline requires the original acceleration recordings as input.
 
-See [Releases](https://github.com/koikeyukaqp-collab/bilateral-clap-timing/releases) for versioned copies of the code and data.
+See [Releases](https://github.com/koikeyukaqp-collab/bilateral-clap-timing/releases) for versioned packages.
