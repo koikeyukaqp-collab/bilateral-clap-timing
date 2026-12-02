@@ -1,0 +1,5 @@
+Release title
+Bilateral Clap Timing Data v1.0.0
+
+Release description
+This dataset contains 53,938 clap timestamps across 119 trials in the on-beat, off-beat, and subdivision conditions. The archive contains trial-level CSVs and an English README documenting the time reference and the five single-hand timing decisions. Download bilateral-clap-timing-data.zip from the release assets.
